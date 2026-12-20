@@ -26,8 +26,10 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
+    "dotenv": "^18.0.10",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
+    "http-server": "^14.1.1",
     "husky": "^9.1.7",
     "jsdom": "^29.1.1",
     "lint-staged": "^17.7.0",

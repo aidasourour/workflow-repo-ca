@@ -1,0 +1,7 @@
+node_modules/
+package-lock.json
+css/style.css
+playwright-report/
+test-results/
+coverage/
+.env
